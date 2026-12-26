@@ -1,0 +1,34 @@
+# Personal profile, local Drive catalog & secrets (NEVER commit personal handles or API keys!)
+MY_PROFILE.md
+assets/catalog.json
+.env
+*.env
+
+# Media & Concat working directories
+raw/*
+!raw/.gitkeep
+projects/*
+!projects/.gitkeep
+post/*
+!post/.gitkeep
+done/*
+!done/.gitkeep
+
+# Large media, font & binary files
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.ttf
+*.otf
+*.concat
+
+# Python & OS clutter
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
